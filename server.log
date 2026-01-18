@@ -1,0 +1,45 @@
+Server listening on http://localhost:3000
+POST /api/contacts incoming body: {
+  name: 'Kolla Mohan',
+  email: 'raom8925@gmail.com',
+  phone: '6374251263',
+  address: 'Plot 29A, Padma Street, VGN Avenue Phase 1, Nolambur, Mogappair ERI Scheme, Chennai',
+  userId: 'u_1768674809985_iof1ap'
+}
+POST /api/contacts headers x-user-id: undefined
+DELETE /api/contacts/:id -> 22 userId= u_1768674809985_iof1ap
+POST /api/contacts incoming body: {
+  name: 'Deepthi',
+  email: 'keerthideepthi1126@gmail.com',
+  phone: '+917207863905',
+  address: 'Srinivas nagar colony, Opposite SBI Bank, 80 Feet road',
+  userId: 'u_1768674809985_iof1ap'
+}
+POST /api/contacts headers x-user-id: undefined
+DELETE /api/contacts/:id -> 24 userId= u_1768674809985_iof1ap
+DELETE /api/contacts/:id -> 23 userId= u_1768674809985_iof1ap
+DELETE /api/contacts/:id -> 21 userId= u_1768674809985_iof1ap
+POST /api/contacts incoming body: {
+  name: 'Kolla Mohan',
+  email: 'raom8925@gmail.com',
+  phone: '+916374251263',
+  address: 'Plot 29A, Padma Street, VGN Avenue Phase 1, Nolambur, Mogappair ERI Scheme, Chennai',
+  userId: 'u_1768674809985_iof1ap'
+}
+POST /api/contacts headers x-user-id: undefined
+POST /api/contacts incoming body: {
+  name: 'Jyothsna',
+  email: 'jyothsnakeerthi96@gmail.com',
+  phone: '+918317533943',
+  address: 'Srinivas nagar colony, Opposite SBI Bank, 80 Feet road',
+  userId: 'u_1768674809985_iof1ap'
+}
+POST /api/contacts headers x-user-id: undefined
+POST /api/contacts incoming body: {
+  name: 'Deepthi',
+  email: 'keerthideepthi1126@gmail.com',
+  phone: '+917207863905',
+  address: 'Srinivas nagar colony, Opposite SBI Bank, 80 Feet road',
+  userId: 'u_1768674809985_iof1ap'
+}
+POST /api/contacts headers x-user-id: undefined
